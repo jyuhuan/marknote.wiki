@@ -32,6 +32,8 @@ The note renderer process can create, read, update, and delete notes as follows:
   }
   ```
 
+- `na:update(Note): Promise` asks the main process to update an existing note. The caller should use `.then()` to handle successful or failed updates. 
+
 - `na:delete(id): Promise` asks the main process to delete a note. The caller should use `.then()` to handle a successful or failed deletion. 
 
 
