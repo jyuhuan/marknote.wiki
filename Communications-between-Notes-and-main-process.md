@@ -19,7 +19,7 @@ All messages belonging to this category will bear the prefix `na:`, meaning **n*
 ### CRUD
 The note renderer process can create, read, update, and delete notes as follows:
 
-- `na:create(): Note` asks the main process to create a new Note object, which will have the following structure and values:
+- `na:create(): Unit` asks the main process to create a new Note window. The new note will have the following properties:
 
   ```javascript
   {
