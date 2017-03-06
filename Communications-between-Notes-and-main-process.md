@@ -3,7 +3,7 @@ This page summarizes the IPC between the main process and the note renderer proc
 To simply notation, we use `msg-name(input): output` to refer to a message than can be sent as follows
 
 ```javascript
-ipcSender.send('msg-name', args)
+ipcSender.send('msg-name', input)
 ```
 
 and received as follows
