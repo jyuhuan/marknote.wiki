@@ -17,7 +17,7 @@ The file `note.js` contains the code for the renderer process of a note. It has 
 
 ## Maintenance 
 
-When the app launches, the main process will create a new `BrowserWindow` which loads `note.html` for every undone note in the database. Then, the main process assigns each note object to each note window by sending them a message via the window's `webContents`. 
+When the app launches, the main process will create a new `BrowserWindow` which loads `note.html` for every undone note in the database. Then, the main process sends information about each note (such as the note object, and the positions, heights, and widths of the note window) to each note window by sending them a message via the window's `webContents`. 
 
 The buttons on the top-right corner of any note window are responsible for managing notes.
 
